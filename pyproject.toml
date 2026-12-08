@@ -7,7 +7,7 @@ name = "mets-mods2tei"
 version = "0.2.0"
 description = "Convert digital documents in METS/MODS format to TEI"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.10"
 dynamic = ["dependencies", "optional-dependencies"]
 license = "Apache-2.0"
 license-files = ["LICENSE"]
