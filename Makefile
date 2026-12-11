@@ -41,7 +41,7 @@ check:
 
 # Run all unit tests
 test: check
-	$(PYTHON) -m pytest --cov=. --cov-report=xml
+	$(PYTHON) -m pytest --cov=mets_mods2tei --cov-report=xml
 
 # Run coverage tests
 coverage:
